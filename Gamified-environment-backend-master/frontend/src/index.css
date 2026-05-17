@@ -1,0 +1,99 @@
+@import "tailwindcss";
+/*@tailwind base;*/
+/*@tailwind components;*/
+@tailwind utilities;
+
+/* =====================================
+   Environmental Learning Theme 🌱
+===================================== */
+@theme {
+    /* Fonts */
+    --font-heading: Poppins, Fredoka, sans-serif;
+    --font-body: Inter, Nunito, sans-serif;
+    --font-accent: Space Grotesk, monospace;
+
+    /* 🌿 Primary Green (Nature) */
+    --color-primary: hsl(145 65% 42%);
+    --color-primary-dark: hsl(145 65% 32%);
+    --color-primary-light: hsl(145 65% 55%);
+    --color-primary-glow: hsl(145 65% 42% / 0.35);
+
+    /* 📘 Secondary Blue (Education / Trust) */
+    --color-secondary: hsl(205 75% 50%);
+    --color-secondary-dark: hsl(205 75% 40%);
+    --color-secondary-light: hsl(205 75% 65%);
+
+    /* 🌞 Accent Yellow (Optimism / Highlights) */
+    --color-accent: hsl(48 95% 60%);
+    --color-accent-dark: hsl(48 95% 45%);
+    --color-accent-light: hsl(48 95% 75%);
+
+    /* ✅ Success */
+    --color-success: hsl(150 70% 45%);
+    --color-success-dark: hsl(150 70% 35%);
+    --color-success-light: hsl(150 70% 60%);
+
+    /* 🚨 Danger */
+    --color-danger: hsl(5 80% 55%);
+    --color-danger-dark: hsl(5 80% 40%);
+    --color-danger-light: hsl(5 80% 70%);
+
+    /* 🌈 Gradients */
+    --background-image-gradient-primary: linear-gradient(
+            135deg,
+            hsl(145 65% 42%) 0%,
+            hsl(170 60% 45%) 100%
+    );
+
+    --background-image-gradient-accent: linear-gradient(
+            135deg,
+            hsl(48 95% 60%) 0%,
+            hsl(35 95% 60%) 100%
+    );
+
+    --background-image-gradient-success: linear-gradient(
+            135deg,
+            hsl(150 70% 45%) 0%,
+            hsl(170 70% 45%) 100%
+    );
+
+    /* 🍃 Soft Nature Mesh Background */
+    --background-image-gradient-mesh:
+            radial-gradient(at 0% 0%, hsl(145 65% 70%) 0px, transparent 50%),
+            radial-gradient(at 100% 0%, hsl(205 75% 70%) 0px, transparent 50%),
+            radial-gradient(at 100% 100%, hsl(48 95% 70%) 0px, transparent 50%),
+            radial-gradient(at 0% 100%, hsl(170 60% 65%) 0px, transparent 50%);
+
+    /* 🌫 Shadows */
+    --shadow-sm: 0 2px 8px rgb(0 0 0 / 0.06);
+    --shadow-md: 0 4px 16px rgb(0 0 0 / 0.08);
+    --shadow-lg: 0 8px 32px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 16px 48px rgb(0 0 0 / 0.12);
+
+    --shadow-3d: 0 6px 0 rgb(0 0 0 / 0.12);
+    --shadow-glow: 0 0 24px hsl(145 65% 42% / 0.35);
+    --shadow-glow-accent: 0 0 24px hsl(48 95% 60% / 0.4);
+
+    /* Blur */
+    --backdrop-blur-xs: 2px;
+}
+
+/* Lesson HTML content rendering */
+.lesson-content h1 { font-size: 2rem; font-weight: 700; margin: 1.5rem 0 0.75rem; }
+.lesson-content h2 { font-size: 1.5rem; font-weight: 700; margin: 1.25rem 0 0.5rem; }
+.lesson-content h3 { font-size: 1.25rem; font-weight: 600; margin: 1rem 0 0.5rem; }
+.lesson-content p { margin: 0.75rem 0; line-height: 1.75; }
+.lesson-content ul { list-style: disc; padding-left: 1.5rem; margin: 0.75rem 0; }
+.lesson-content ol { list-style: decimal; padding-left: 1.5rem; margin: 0.75rem 0; }
+.lesson-content li { margin: 0.25rem 0; }
+.lesson-content strong { font-weight: 700; }
+.lesson-content em { font-style: italic; }
+.lesson-content blockquote { border-left: 4px solid #16a34a; padding-left: 1rem; color: #4b5563; margin: 1rem 0; font-style: italic; }
+.lesson-content a { color: #16a34a; text-decoration: underline; }
+.lesson-content code { background: #f3f4f6; border-radius: 4px; padding: 2px 6px; font-family: monospace; font-size: 0.9em; }
+.lesson-content pre { background: #1f2937; color: #f9fafb; padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 1rem 0; }
+.lesson-content pre code { background: none; padding: 0; }
+.lesson-content img { max-width: 100%; border-radius: 8px; margin: 1rem 0; }
+.lesson-content table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.lesson-content th, .lesson-content td { border: 1px solid #e5e7eb; padding: 0.5rem 0.75rem; text-align: left; }
+.lesson-content th { background: #f9fafb; font-weight: 600; }
